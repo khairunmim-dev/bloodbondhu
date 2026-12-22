@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BloodBondhu — Find a Blood Donor Near You</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="#top"><span class="drop" aria-hidden="true"></span>Blood<strong>Bondhu</strong></a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle"><label for="nav-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+<nav class="main-nav"><a href="#top">Home</a><a href="#groups">Blood Groups</a><a href="#donors">Donors</a><a href="#how">How It Works</a><a href="#register">Register</a><a href="#contact">Contact</a><a class="nav-cta" href="#register">Become a Donor</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="kicker">Emergency blood donor finder · Bangladesh</p>
+<h1>When minutes matter, find a <em>bondhu</em> who can give.</h1>
+<p class="lead">Search by blood group and area, see nearby willing donors, and reach out fast. One bag of blood can save a life, and your neighbour may be the match.</p>
+<form class="search-panel" action="#donors">
+<label>Blood group<select name="group"><option>Any group</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></label>
+<label>Area<select name="area"><option>Any area</option><option>Mirpur</option><option>Uttara</option><option>Dhanmondi</option><option>Mohammadpur</option><option>Chattogram</option><option>Khulna</option><option>Rajshahi</option><option>Sylhet</option></select></label>
+<label>Needed by<select name="when"><option>Right now</option><option>Today</option><option>This week</option></select></label>
+<button type="submit">Find Donors</button>
+</form>
+<p class="note">Demo website for learning. Donor names below are fictional examples, not real people.</p>
+</div>
+<figure class="hero-img"><img src="assets/hero.webp" alt="Volunteers smiling at a community blood donation camp in Dhaka"><figcaption>A donor camp in Dhaka. Giving takes about 15 minutes.</figcaption></figure>
+</div></section>
+<section class="stats"><div class="wrap stats-grid">
+<div><strong>8</strong><span>blood groups covered</span></div>
+<div><strong>64</strong><span>districts, one goal</span></div>
+<div><strong>15 min</strong><span>to donate, start to finish</span></div>
+<div><strong>3 lives</strong><span>can be helped by one bag</span></div>
+</div></section>
+<section id="groups" class="section"><div class="wrap">
+<p class="kicker">Start here</p><h2>Choose a blood group</h2>
+<p class="section-lead">Tap a group to see demo donors. O negative is the universal donor group, AB positive can receive from all groups.</p>
+<div class="group-grid">
+<a class="group-card" href="#donors"><strong>A+</strong><span>Common · demo donors listed</span></a>
+<a class="group-card" href="#donors"><strong>A−</strong><span>Less common · always needed</span></a>
+<a class="group-card" href="#donors"><strong>B+</strong><span>Common in Bangladesh</span></a>
+<a class="group-card" href="#donors"><strong>B−</strong><span>Rare · register if you can</span></a>
+<a class="group-card" href="#donors"><strong>O+</strong><span>Most requested group</span></a>
+<a class="group-card" href="#donors"><strong>O−</strong><span>Universal donor</span></a>
+<a class="group-card" href="#donors"><strong>AB+</strong><span>Universal receiver</span></a>
+<a class="group-card" href="#donors"><strong>AB−</strong><span>Rarest group</span></a>
+</div></div></section>
+<section id="donors" class="section alt"><div class="wrap">
+<p class="kicker">Demo donor list</p><h2>Willing donors near you</h2>
+<p class="section-lead">These are fictional demo profiles to show the layout. In a real version, donors would register themselves and choose what contact detail to share.</p>
+<div class="chips"><span class="chip active">All groups</span><span class="chip">O+</span><span class="chip">B+</span><span class="chip">A+</span><span class="chip">Mirpur</span><span class="chip">Uttara</span></div>
+<div class="donor-grid">
+<article class="donor"><span class="badge">O+</span><h3>Demo Donor One</h3><p>Mirpur, Dhaka</p><p class="meta">Last donated 4 months ago · Available today</p><a href="#register">Request contact</a></article>
+<article class="donor"><span class="badge">B+</span><h3>Demo Donor Two</h3><p>Uttara, Dhaka</p><p class="meta">Last donated 6 months ago · Available today</p><a href="#register">Request contact</a></article>
+<article class="donor"><span class="badge">A+</span><h3>Demo Donor Three</h3><p>Dhanmondi, Dhaka</p><p class="meta">First time donor · Available this week</p><a href="#register">Request contact</a></article>
+<article class="donor"><span class="badge">O−</span><h3>Demo Donor Four</h3><p>Mohammadpur, Dhaka</p><p class="meta">Universal donor · Available today</p><a href="#register">Request contact</a></article>
+<article class="donor"><span class="badge">AB+</span><h3>Demo Donor Five</h3><p>Chattogram</p><p class="meta">Last donated 3 months ago · Available this week</p><a href="#register">Request contact</a></article>
+<article class="donor"><span class="badge">B−</span><h3>Demo Donor Six</h3><p>Khulna</p><p class="meta">Rare group · Available today</p><a href="#register">Request contact</a></article>
+</div></div></section>
+<section id="how" class="section"><div class="wrap">
+<p class="kicker">Simple steps</p><h2>How BloodBondhu works</h2>
+<div class="steps">
+<article><span>1</span><h3>Search</h3><p>Pick the blood group and your area. In an emergency, start with donors closest to the hospital.</p></article>
+<article><span>2</span><h3>Contact</h3><p>Call or message the donor, share the hospital name, ward and how many bags are needed.</p></article>
+<article><span>3</span><h3>Donate safely</h3><p>The hospital or blood bank screens the donor and cross-matches the blood before transfusion.</p></article>
+</div>
+<div class="tips"><h3>Emergency tips</h3><ul>
+<li>Keep the patient's blood group report and hospital details ready before calling.</li>
+<li>Ask 2 or 3 donors, not just one, in case someone is unwell or too far away.</li>
+<li>Never pay for blood. Donation is voluntary, and hospitals screen every bag.</li>
+<li>Thank your donor, and offer them a meal and rest after donating.</li>
+</ul></div>
+</div></section>
+<section id="register" class="section alt"><div class="wrap register-grid">
+<div><p class="kicker">Be someone's bondhu</p><h2>Register as a donor</h2>
+<p class="section-lead">Healthy adults aged 18 to 60, weighing at least 50 kg, can usually donate every 3 to 4 months. This form is a static demo, it does not send or store anything yet.</p></div>
+<form class="register-form" action="#register">
+<label>Full name<input type="text" placeholder="Your name"></label>
+<label>Blood group<select><option>Select group</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></label>
+<label>Area<input type="text" placeholder="Mirpur, Dhaka"></label>
+<label>Mobile number<input type="tel" placeholder="01XXXXXXXXX"></label>
+<button type="submit">Register as Donor</button>
+</form>
+</div></section>
+<section id="contact" class="section"><div class="wrap">
+<div class="creator-card">
+<div class="creator-copy">
+<p class="kicker">Contact</p><h2>About the Creator</h2>
+<p class="creator-name">Mst. Khairun Nessa Mim</p>
+<p class="section-lead">Final-year CSE student and aspiring web developer from Dhaka, Bangladesh. BloodBondhu is a responsive HTML and CSS layout project built to solve a real problem: finding a blood donor fast when minutes matter. To see more of my work, visit my portfolio or connect on GitHub.</p>
+</div>
+<div class="creator-actions">
+<a class="creator-btn" href="https://khairunmim-dev.github.io/" target="_blank" rel="noopener">Visit My Portfolio</a>
+<a class="creator-btn dark" href="https://github.com/khairunmim-dev" target="_blank" rel="noopener">View GitHub</a>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap footer-grid">
+<div><p class="brand light"><span class="drop" aria-hidden="true"></span>Blood<strong>Bondhu</strong></p><p>A responsive layout project solving a real problem: finding a blood donor fast in Bangladesh.</p></div>
+<div><h3>Explore</h3><a href="#groups">Blood Groups</a><a href="#donors">Donors</a><a href="#how">How It Works</a><a href="#register">Register</a><a href="#contact">Contact</a></div>
+<div><h3>Remember</h3><p>Demo project. Donor profiles are fictional. In a real emergency, contact the hospital blood bank first.</p></div>
+</div><div class="wrap credit">Built by Mst. Khairun Nessa Mim · HTML and CSS responsive layout</div></footer>
+</body></html>
